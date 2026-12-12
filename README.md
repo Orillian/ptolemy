@@ -25,8 +25,8 @@ If you miss your Power Mac G4 or PowerBook G4, Ptolemy gives you one back, in a 
   software.
 - **Mac OS 9 on its own.** Not Classic inside Mac OS X: Mac OS 9.2.2 starts by itself, with sound, the network, 3D on
   the Radeon 9000 (RAVE and OpenGL) and, if you choose it, Glide on a Voodoo 5 beside it.
-- **Faster than the fastest real G4, mostly.** In Geekbench 2 one emulated G4 scores up to about 5100 and two of
-  them about 6100; the fastest real G4, a Power Mac G4 with two 1.42 GHz processors, averages about 1220. vecLib's
+- **Faster than the fastest real G4, mostly.** In Geekbench 2 one emulated G4 scores up to about 6400 and two of
+  them about 7200; the fastest real G4, a Power Mac G4 with two 1.42 GHz processors, averages about 1220. vecLib's
   FFT is only about as fast as on a real G4 (see [Known limitations](#known-limitations)).
 - **3D on the Mac's GPU.** Halo, Doom 3, Unreal Tournament 2004 in Mac OS X; Unreal, Unreal Tournament, Tomb Raider,
   Carmageddon 2, F/A-18 Korea in Mac OS 9 - among those we tried.
@@ -141,8 +141,8 @@ host, and that is where its speed and its 3D come from:
   interpreter and against Unicorn; Antiochus compares 438 OpenGL cases with Apple's software renderer in Tiger and
   Leopard.
 
-On a MacBook Air with the M4, Tiger in Ptolemy scores about 5100 in Geekbench 2.2 and Leopard on a Dual G4 about
-6100; the fastest real G4, a Power Mac G4 with two 1.42 GHz processors, averages about 1220, and Geekbench's
+On a MacBook Air with the M4, Tiger in Ptolemy scores about 6400 in Geekbench 2.2 and Leopard on a Dual G4 about
+7200; the fastest real G4, a Power Mac G4 with two 1.42 GHz processors, averages about 1220, and Geekbench's
 baseline, a Power Mac G5 at 1.6 GHz, scores 1000. Halo's built-in time demo runs at about 90 fps with 2× FSAA, and
 Tiger reaches its desktop about 10 seconds after the machine starts.
 Published Geekbench 2.2 results for Tiger in [QEMU 7.0 on an M1 Mac mini](https://browser.geekbench.com/geekbench2/2730728)
@@ -358,9 +358,9 @@ before.
 | SimCity 4 | Starts from its disc image; tutorial cities render with their trees and buildings |
 | Fallout 2 | 640 × 480 in 256 colours |
 | Classic (Mac OS 9.2.2) | Starts in Tiger; Age of Empires plays |
-| Cinebench R10 | Tiger: CPU 3138, OpenGL about 5200. Leopard: CPU 3194, OpenGL 5520. Leopard on Dual G4: x CPU 5771 (1.80×) |
-| Geekbench 2.2 | Tiger 5084, Leopard 5111, Leopard on Dual G4 6097 (a real dual 1.42 GHz Power Mac G4 averages about 1220) |
-| Xbench 1.3 | Tiger: User Interface 294, OpenGL 212, vecLib FFT 66. Leopard: CPU 155.8, Floating Point Basic 97.5, vecLib FFT 73.4 |
+| Cinebench R10 | Tiger: CPU 3166, OpenGL about 5700. Leopard: CPU 3182, OpenGL 5520. Leopard on Dual G4: x CPU 5807 (1.82×) |
+| Geekbench 2.2 | Tiger and Leopard 6400, Leopard on Dual G4 7157 (a real dual 1.42 GHz Power Mac G4 averages about 1220) |
+| Xbench 1.3 | Tiger: User Interface 381, OpenGL 215, vecLib FFT 68, CPU 151, Floating Point Basic 97.5, Quartz 367 |
 | Photo Booth (Leopard) | Sees the Mac's camera as a USB camera |
 | Unreal Tournament 2004 (Leopard) | ONS-Torlan at 1024 × 768: 71–74 fps |
 | Quake 3 Arena 1.32 | Plays in Tiger. `timedemo four` at 1024 × 768, high quality (texture detail and geometry at maximum, trilinear, 32-bit), sound off, after a warm-up run: 438–455 fps on one G4 7447A with the Radeon 9700, 752–785 fps on Dual G4 with `r_smp 1`, 421–431 fps with the Radeon 9000 |
