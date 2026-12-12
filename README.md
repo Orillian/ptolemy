@@ -432,7 +432,11 @@ Don’t drag Mac OS 9 files onto Ptolemy’s window: that copy loses their resou
 - **Voodoo 5.** Glide and RAVE are complete enough for the games above; 3dfx's OpenGL in a window is foggy, as on the
   real card. SLI is modelled, but no game we tried turns it on. With the Radeon 9000 and the Voodoo 5 together in
   Mac OS 9, icons can move to the Voodoo's second "monitor", where the pointer may not work properly. For full
-  stability use one card or the other.
+  stability use one card or the other. Also, two paths can freeze Mac OS 9: Glide drawing with a 24-bit W buffer
+  in 32-bit colour, and 3dfx's OpenGL drawing with two textures at once. Reading back what the Voodoo has drawn can
+  return the previous picture. We have not seen these in the games listed above. Fixes are planned for the next release.
+- **RAVE on the Radeon 9000 in Mac OS 9** ATI's RAVE draws no fog, and textures in windowed RAVE contexts come out black;
+  full-screen RAVE textures are correct.
 - **Quake 3 in Mac OS 9.** Quake 3 Arena can quit with "an error of type 3" when its video mode changes in the game,
   with either recommended install CD and with or without the Voodoo 5. Quit and restart Quake 3 after changing the
   mode. Quake 3 for Mac OS X runs well (tested in Jaguar).
