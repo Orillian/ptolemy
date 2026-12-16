@@ -31,8 +31,9 @@ actually ran it on. Both Macs start from the same firmware, a fork of OpenBIOS.
   exactly. Before that, windows in 256 colours came out as a checkerboard.
 - **The pointer.** The classic Mac pointer comes from the mouse driver, not from a tablet. Ptolemy Tools Classic places
   the cursor itself, once a frame.
-- **Not every image.** One image we tried, an English 9.2.2 Universal edition of 2002, stopped in its installer in five
-  tries of eight ("Problems were encountered reading the source file Big System Morsels"). The cause is not found yet.
+- **Not every image.** Only one image we tried, an English 9.2.2 Universal edition of 2002 (macos-922-uni.zip),
+  stopped in its installer in five tries of eight ("Problems were encountered reading the source file Big System
+  Morsels"). The cause is not found yet.
 
 ## Mac OS X 10.0 Cheetah and 10.1 Puma
 
