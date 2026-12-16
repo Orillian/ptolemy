@@ -27,8 +27,8 @@ If you miss your Power Mac G4 or PowerBook G4, Ptolemy gives you one back, in a 
   and 3D on the Radeon 9000 (RAVE and ATI's OpenGL). Optionally, a Voodoo 5 sits beside the Radeon for Glide games.
 
   **If you miss the OS X Dock in OS 9, try [Ptolemy Dock](https://github.com/dadanobel/ptolemy-dock).**
-- **Faster than any real G4.** On a MacBook Air with the M4, Geekbench 2 scores about 6600 in Tiger on one emulated
-  G4 and about 7450 in Leopard on two. The fastest real G4, a Power Mac G4 with two 1.42 GHz processors, averages
+- **Faster than any real G4.** On a MacBook Air with the M4, Geekbench 2 scores 6638 in Tiger on one emulated
+  G4 and 7481 in Leopard on two. The fastest real G4, a Power Mac G4 with two 1.42 GHz processors, averages
   about 1220.
 - **3D on the Mac's GPU.** Quartz Extreme and Core Image work, and so do games. In Mac OS X: Halo, Doom 3, Quake 3,
   Unreal Tournament 2004. In Mac OS 9: Unreal, Unreal Tournament, Tomb Raider, Carmageddon 2, F/A-18 Korea.
@@ -65,6 +65,8 @@ If you miss your Power Mac G4 or PowerBook G4, Ptolemy gives you one back, in a 
 | Mac OS X 10.2 Jaguar | PowerBook G4, G3 or G4 | Radeon 9000 | Yes | Supported |
 | Mac OS X 10.1 Puma, 10.0 Cheetah | PowerBook G4, G3 or G4 7400 | Radeon 7500, the first Radeon | No | For the curious |
 
+<p align="center"><img src="assets/readme/beta6-mac-os-9.jpg" alt="Mac OS 9: Radeon 9000 for the desktop, RAVE and OpenGL; Voodoo 5 5500 for Glide" width="640"></p>
+
 ## Download
 
 `Ptolemy-1.0.zip` is on the [Releases](https://github.com/dadanobel/ptolemy/releases) page. You need:
@@ -96,24 +98,25 @@ restarts and shuts it down, inserts disk images and moves files.
 
 ## What has been tried
 
-On a 13.6-inch MacBook Air with the M4 (10-core CPU and GPU, 24 GB), macOS 27. Numbers are from the release they are
-marked with; everything not listed is untested.
+On a 13.6-inch MacBook Air with the M4 (10-core CPU and GPU, 24 GB), macOS 27. Numbers are the best runs of the
+release they are marked with; everything not listed is untested.
 
 | Software | Result |
 |---|---|
 | Tiger 10.4, Leopard 10.5 | Install from the DVD; Tiger updates to 10.4.11; Finder and Dock with Quartz Extreme |
 | Jaguar 10.2, Panther 10.3 | Install from their CDs; run with Ptolemy Tools |
-| Geekbench 2 (1.0, 1024 × 768) | Tiger, one G4: about 6600. Leopard, Dual G4: about 7450 |
+| Geekbench 2 (1.0, 1024 × 768) | Tiger, one G4: 6638. Leopard, Dual G4: 7481 |
+| Xbench 1.3 (1.0, 1024 × 768) | Tiger: CPU 163.9, Floating Point Basic 108.7, AltiVec Basic 1541.3, vecLib FFT 76.0, Quartz 381.3. Leopard, Dual G4: CPU 161.3, Quartz 465.7 |
 | Cinebench R10 (beta 6) | Tiger: CPU 3166, OpenGL about 5700. Leopard: CPU 3182, OpenGL 5520; Dual G4: x CPU 5807 (1.82×) |
-| Xbench 1.3 (beta 6) | Tiger: User Interface 381, OpenGL 215, vecLib FFT 68, CPU 151, Floating Point Basic 97.5, Quartz 367 |
-| Halo (beta 1) | Built-in time demo at 800 × 600, 2× FSAA, lens flares: 87–95 fps |
-| Doom 3 1.3.1 (beta 6) | `timedemo demo1`, 1024 × 768, Leopard: about 73 fps |
-| Quake 3 Arena 1.32 (beta 6) | Tiger, 1024 × 768, high quality: 438–455 fps on one G4, 752–785 on Dual G4 with `r_smp 1` |
-| Unreal Tournament 2004 (beta 5) | Leopard, ONS-Torlan, 1024 × 768: 71–74 fps |
+| Halo (1.0) | Tiger, 1472 × 924, 2× FSAA, drawn at twice the size with MetalFX, a LAN game on Blood Gulch: 55.5 fps |
+| Doom 3 1.3.1 (1.0) | `timedemo demo1`, 1024 × 768, Leopard: 73.6 fps |
+| Quake 3 Arena 1.32 (beta 6) | Tiger, 1024 × 768, high quality: 455 fps on one G4, 785 on Dual G4 with `r_smp 1` |
+| Unreal Tournament 2004 (beta 5) | Leopard, ONS-Torlan, 1024 × 768: 74 fps |
 | QuickTime Player | 1080p H.264 at 30 fps, no frames dropped (Ptolemy Video) |
 | Photo Booth, Office 2004, SimCity 4, Cro-Mag Rally, Fallout 2 | Run |
 | Mac OS 9.2.2 | Installs from the CD; Finder, sound, network, Ptolemy Tools Classic |
-| Unreal, Unreal Tournament, Carmageddon 2, F/A-18 Korea (Mac OS 9) | Glide on the Voodoo 5; UT and Carmageddon 2 also with RAVE on the Radeon 9000 |
+| Unreal Tournament (Mac OS 9, 1.0) | DM-Morpheus, 1024 × 768: 59.0 fps with Glide on the Voodoo 5 (one chip), 52.6 fps with RAVE on the Radeon 9000 (32-bit, 8 bots) |
+| Unreal, Carmageddon 2, F/A-18 Korea (Mac OS 9) | Glide on the Voodoo 5; Carmageddon 2 also with RAVE on the Radeon 9000 |
 | Tomb Raider: The Last Revelation, Terminus, Quake 3 (Mac OS 9) | ATI's OpenGL on the Radeon 9000; Quake 3 also with 3dfx's OpenGL on the Voodoo 5 |
 | Apple Hardware Test | Passes processor, floating point, AltiVec, caches and memory |
 
@@ -135,6 +138,8 @@ in software. Its speed comes from where that work runs.
 | **Ptolemy Tools** | Inside Mac OS X 10.2–10.5 and Mac OS 9: display modes, cursor and gamma; the clipboard and files; an orderly restart and shut down; H.264 for QuickTime on the Mac's decoder. They talk to Ptolemy through private calls. | `guest/` |
 | **Ptolemy.app** | The launcher: installs systems from your images and keeps your machines and their settings. | `product/` |
 
+<p align="center"><img src="assets/readme/beta6-epicycle.jpg" alt="Epicycle: PowerPC to ARM64, block by block" width="640"></p>
+
 **The processor.** Epicycle compiles PowerPC code to ARM64 directly, without an intermediate representation:
 - PowerPC registers stay in ARM64 registers within a block, and blocks are linked by direct branches;
 - floating point keeps the PowerPC's rounding and FPSCR rules;
@@ -146,6 +151,10 @@ load or store is one ARM64 load or store and a byte swap. An interpreter handles
 Leopard can run on two G4s. Each runs on its own Mac core, and while both run the PowerPC's barriers become ARM
 barriers. See [epicycle/README.md](epicycle/README.md).
 
+<p align="center"><img src="assets/screenshots/leopard-dual-g4-cinebench.jpg" alt="Cinebench R10 in Leopard on Dual G4" width="640"></p>
+
+<p align="center"><img src="assets/readme/beta6-optics.jpg" alt="Optics: PM4 commands to GPU state to Metal, for the Radeon 9000 and the Radeon 9700" width="640"></p>
+
 **The graphics.** Optics works at the level of the card's registers and command ring, so ATI's own drivers run as on
 the real card. That covers Quartz Extreme, OpenGL and RAVE in Mac OS X and Mac OS 9.
 - Every draw becomes one Metal draw.
@@ -154,6 +163,8 @@ the real card. That covers Quartz Extreme, OpenGL and RAVE in Mac OS X and Mac O
 - 3D can be drawn at 1.5 or 2 times its size and scaled with MetalFX.
 - The Voodoo 5's triangles are drawn by a shader built from the same C as its reference path, so both give the same
   bits.
+
+<p align="center"><img src="assets/readme/beta6-metal.jpg" alt="Metal: the guest's 3D on the Mac's GPU, for the Radeon and the Voodoo 5" width="640"></p>
 
 The engine links Apple's frameworks only: no host OpenGL, no Vulkan layer. See [docs/metal.md](docs/metal.md) and
 [docs/graphics.md](docs/graphics.md).
@@ -192,8 +203,8 @@ CD, and ATI's drivers for the Radeon 9000 (Graphics Accelerator 5.6.5, the set a
 ## Good to know
 
 - **Mac OS 9 install media.** Use an Apple CD image or the 2013 Universal edition (MacOS9Lives); Chinese and Japanese
-  CDs install too. One image we tried, an English 9.2.2 Universal edition of 2002, stopped in its installer with a
-  read error in five tries of eight; the cause is not found yet.
+  CDs install too. Only one image we tried, an English 9.2.2 Universal edition of 2002 (macos-922-uni.zip), stopped
+  in its installer with a read error in five tries of eight; the cause is not found yet.
 - **Mac OS 9 disks** are at most 128 GB, the limit of the ATA driver on its CDs. Mac OS X disks go up to 2047 GB.
 - **Old installers in Mac OS 9.** Some installers of the 1990s, Zork Nemesis's among them, put their Sound Manager 3.1
   in place of Mac OS 9.2.2's own (3.7.1); newer games then quit with "SoundLib--SoundConverterSetInfo could not be
@@ -238,11 +249,6 @@ The firmware ROM, Ptolemy Tools and the app have their own steps: see [docs/buil
 - adespoton, startergo, tux-linux
 - [OpenBIOS](https://github.com/openbios/openbios), [macos-powerpc](https://github.com/macos-powerpc), Mesa
 
-## License
-
-GPL-2.0-or-later; see [LICENSE](LICENSE). Mac OS X, Metal, Halo, Doom 3 and the other names here are trademarks of
-their owners. Ptolemy is not affiliated with Apple or with any of them.
-
 ## Changes since beta 6
 
 - **Your language.** Ptolemy's interface comes in seven languages. Choose one in Ptolemy › Language; by default it
@@ -285,3 +291,8 @@ their owners. Ptolemy is not affiliated with Apple or with any of them.
   folder with a question mark over Open Firmware's prompt. Unsupported.
 - **Drag and drop.** Automatic mouse capture waits until no button is down, so a drawing stroke is not cut (#40). A
   machine's folder is a package in the Finder (#31).
+
+## License
+
+GPL-2.0-or-later; see [LICENSE](LICENSE). Mac OS X, Metal, Halo, Doom 3 and the other names here are trademarks of
+their owners. Ptolemy is not affiliated with Apple or with any of them.
