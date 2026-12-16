@@ -98,6 +98,8 @@ restarts and shuts it down, inserts disk images and moves files.
 
 ## What has been tried
 
+<p align="center"><img src="assets/screenshots/leopard-dual-g4-cinebench.jpg" alt="Cinebench R10 in Leopard on Dual G4" width="640"></p>
+
 On a 13.6-inch MacBook Air with the M4 (10-core CPU and GPU, 24 GB), macOS 27. Numbers are the best runs of the
 release they are marked with; everything not listed is untested.
 
@@ -150,8 +152,6 @@ load or store is one ARM64 load or store and a byte swap. An interpreter handles
 
 Leopard can run on two G4s. Each runs on its own Mac core, and while both run the PowerPC's barriers become ARM
 barriers. See [epicycle/README.md](epicycle/README.md).
-
-<p align="center"><img src="assets/screenshots/leopard-dual-g4-cinebench.jpg" alt="Cinebench R10 in Leopard on Dual G4" width="640"></p>
 
 <p align="center"><img src="assets/readme/beta6-optics.jpg" alt="Optics: PM4 commands to GPU state to Metal, for the Radeon 9000 and the Radeon 9700" width="640"></p>
 
